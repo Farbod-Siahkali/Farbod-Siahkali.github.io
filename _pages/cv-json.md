@@ -1,4 +1,5 @@
 ---
+published: false
 layout: null
 permalink: /cv-json/
 redirect_to: /cv/

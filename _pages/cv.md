@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Curriculum Vitae"
+description: "Curriculum vitae of Farbod Siahkali, Ph.D. student in Electrical Engineering at Purdue University."
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -9,9 +10,7 @@ redirect_from:
 
 {% include base_path %}
 
-[Download my CV (PDF)]({{ base_path }}/files/Farbod_Siahkali_CV.pdf)
-
-The full CV includes detailed research descriptions, publications and manuscripts, teaching, mentoring, service, research software, and technical projects. Updated December 2026.
+<p class="links links--lead"><a class="chip chip--main" href="/files/Farbod_Siahkali_CV.pdf">Download CV (PDF)</a><span class="links__note">Updated December 2026</span></p>
 
 ## Education
 
@@ -55,7 +54,7 @@ Conformal prediction and uncertainty quantification; multi-sensor fusion and rel
 
 {% include research-publications.html brief=true authors=true category="preparation" %}
 
-[Publication details, research summaries, and paper links](/publications/)
+[Summaries and links for every paper](/publications/)
 
 ## Teaching Experience
 
@@ -102,11 +101,7 @@ Conformal prediction and uncertainty quantification; multi-sensor fusion and rel
 
 ## Research Software & Datasets
 
-* [Conformal Prediction-Based Multi-Sensor Classification](https://github.com/Farbod-Siahkali/Conformal-prediction-based-multi-sensor-classification) — conformal late fusion with dependent sensor outputs and synthetic, CIFAR, and MELD experiments.
-* [Source-Tuned Pseudo-Calibration](https://github.com/Farbod-Siahkali/Source-Tuned-Pseudo-Calibration) — notebooks and numerical results for pseudo-calibration under distribution shift.
-* [SIVD dataset and recognition/tracking code](https://github.com/Farbod-Siahkali/Iranian-Vehicle-Tracking-and-Recognition) — 29 vehicle classes and 36,705 images, with recognition and tracking implementations.
-* [DukeMTMC-reID Labeling GUI](https://github.com/Farbod-Siahkali/Labeling-GUI-DukeMTMC-ReID) — pedestrian-attribute annotation and distribution visualization.
-* [Input Image Optimizer](https://github.com/Farbod-Siahkali/Input-Image-Optimizer) — PyTorch input optimization for target-concept visualization.
+Public code and datasets are on the [Software](/software/) page.
 
 ## Additional Projects & Coursework
 
@@ -118,4 +113,4 @@ Conformal prediction and uncertainty quantification; multi-sensor fusion and rel
 
 ## Additional Relevant Coursework
 
-Neural Networks & Deep Learning; Deep Generative Models; Reinforcement Learning; Robotics & Mechatronics; Nonlinear Control Systems; Game Theory; Lumped System Theory.
+Robotics & Mechatronics; Nonlinear Control Systems; Lumped System Theory; Artificial Intelligence; Real Analysis.
