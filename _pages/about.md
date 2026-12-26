@@ -29,7 +29,7 @@ My work uses **Python, PyTorch, and MATLAB**, together with statistical learning
 
 ## Recent Updates
 
-- **2026:** Our active-sensing and deferred-decision trajectory optimization paper is published in **IEEE Control Systems Letters**, with a **CDC 2026 presentation accepted**.
+- **2026:** Our active-sensing and deferred-decision trajectory optimization paper is published in **IEEE Control Systems Letters**, and was presented at **IEEE CDC 2026**.
 - **2026:** Our paper on conformal prediction-based multi-sensor classification is published in **Neurocomputing**.
 - **2026:** Research mentoring in Purdue’s **ASPIRE REU** program.
 
@@ -44,7 +44,7 @@ My work uses **Python, PyTorch, and MATLAB**, together with statistical learning
 ## Background
 
 - **Ph.D. in Electrical Engineering**, Purdue University — expected May 2029.
-- **M.S. in Electrical Engineering**, Purdue University — expected December 2026.
+- **M.S. in Electrical Engineering**, Purdue University — December 2026.
 - **B.S. in Electrical Engineering (Control)**, University of Tehran — July 2023.
 
 My earlier research includes reinforcement learning for epidemic control and opinion shaping, as well as computer vision for detection, re-identification, attribute recognition, and multi-object tracking. I also review for Neurocomputing, IEEE Control Systems Letters, and IEEE CDC.

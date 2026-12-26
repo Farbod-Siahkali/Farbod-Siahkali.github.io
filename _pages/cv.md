@@ -11,12 +11,12 @@ redirect_from:
 
 [Download my CV (PDF)]({{ base_path }}/files/Farbod_Siahkali_CV.pdf)
 
-The full CV includes detailed research descriptions, publications and manuscripts, teaching, mentoring, service, research software, and technical projects. Updated October 2026.
+The full CV includes detailed research descriptions, publications and manuscripts, teaching, mentoring, service, research software, and technical projects. Updated December 2026.
 
 ## Education
 
-* **Ph.D. in Electrical Engineering (Automatic Control Area)**, Purdue University, Aug. 2024 – May 2029 (Expected), West Lafayette, IN, USA. Advisor: Prof. Vijay Gupta. GPA: 3.83/4.00.
-* **M.S. in Electrical Engineering**, Purdue University, Expected December 2026, West Lafayette, IN, USA.
+* **Ph.D. in Electrical Engineering (Automatic Control Area)**, Purdue University, Aug. 2024 – May 2029 (Expected), West Lafayette, IN, USA. Advisor: Prof. Vijay Gupta. GPA: 3.90/4.00.
+* **M.S. in Electrical Engineering**, Purdue University, December 2026, West Lafayette, IN, USA.
 * **B.S. in Electrical Engineering (Control Engineering Branch)**, University of Tehran, Sep. 2019 – July 2023 (18.36/20; 3.92/4.00), Tehran, Iran.
 
 ## Research Interests
