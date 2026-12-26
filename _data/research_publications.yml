@@ -8,7 +8,7 @@
   category: "published"
   selected: true
   authors: "Farbod Siahkali, Mengxue Hou, Vijay Gupta"
-  note: "CDC 2026 presentation accepted."
+  note: "Presented at IEEE CDC 2026."
   source: "https://arxiv.org/abs/2606.22277"
 
 - title: "Conformal Prediction-Based Multi-Sensor Classification"
@@ -93,6 +93,7 @@
 - title: "Adaptive Intrinsic–Normal Conformal Prediction on an Estimated Response Manifold"
   venue: ""
   status: "In preparation."
+  first_author: true
   category: "preparation"
   selected: false
   detail: "Develops conformal prediction for structured responses on estimated low-dimensional manifolds, accounting for intrinsic and normal errors with fresh recalibration and set-convergence analysis under reconstruction and regression assumptions."
