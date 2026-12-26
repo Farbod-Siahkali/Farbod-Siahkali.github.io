@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale: "en-US"
 site_theme: "default" # Currently available options are "default", "air"
-title: "Farbod Siahkali - Academic Website"
+title: "Farbod Siahkali"
 title_separator: "-"
 name: &name "Farbod Siahkali"
-description: &description "Academic portfolio of Farbod Siahkali, specializing in conformal prediction, control theory, machine learning, and optimization."
+description: &description "Farbod Siahkali, Ph.D. student in Electrical Engineering at Purdue University. Conformal prediction, sensor fusion, trajectory optimization, and safe reinforcement learning."
 url: "https://farbod-siahkali.github.io" # The base hostname & protocol for your site
 baseurl: "" # The subpath of your site, e.g., "/blog"
 repository: "Farbod-Siahkali/farbod-siahkali.github.io" # Update with your GitHub username and repository name
@@ -23,7 +23,7 @@ author:
   avatar: "profile.png" # Update with the filename of your profile picture in the /assets/images/ directory
   name: "Farbod Siahkali"
   pronouns: "" # Add if applicable, e.g., "he/him"
-  bio: "Ph.D. student in Electrical Engineering at Purdue University. Reliable perception, planning under uncertainty, and safe learning."
+  bio: "Ph.D. student in Electrical Engineering. Reliable perception, planning under uncertainty, and safe learning."
   location: "West Lafayette, IN, USA"
   employer: "Purdue University"
   #uri: "https://farbod-siahkali.github.io/AboutMe/"
@@ -79,7 +79,7 @@ staticman:
       options:
         format: "iso8601"
 atom_feed:
-  hide: false
+  hide: true
   path: "" # Blank (default) uses feed.xml
 
 # SEO Related
@@ -122,6 +122,24 @@ include:
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
+  # Template sample content, kept in the repository but not published
+  - _posts
+  - CONTRIBUTING.md
+  - README.md
+  - docker-compose.yaml
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
+  - files/bibtex1.bib
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - images/themes
   - .asset-cache
   - .bundle
   - .github
