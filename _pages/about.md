@@ -2,51 +2,44 @@
 permalink: /
 title: ""
 author_profile: true
+description: "Farbod Siahkali is a Ph.D. student in Electrical Engineering at Purdue University working on conformal prediction, sensor fusion, trajectory optimization, and safe reinforcement learning."
 redirect_from:
   - /about/
   - /about.html
 ---
 
-About Me
-======
-I am Farbod Siahkali, a Ph.D. student in Electrical Engineering in the Automatic Control area at Purdue University. I am a Graduate Research Assistant in Prof. Vijay Gupta’s lab, where I develop reliable perception and planning methods for autonomous systems. Before joining Purdue, I earned my B.S. in Electrical Engineering (Control) from the University of Tehran.
+# About Me
 
-My research connects **machine learning, uncertainty quantification, and control**. I am interested in how autonomous systems can combine uncertain observations, decide when to commit to a plan, and learn while respecting safety constraints. My current work spans conformal prediction, multi-sensor fusion, domain adaptation, trajectory optimization, and safe reinforcement learning.
+I am a Ph.D. student in Electrical Engineering (Automatic Control) at **Purdue University**, advised by Prof. Vijay Gupta. I work on perception and planning methods that autonomous systems can rely on when their sensors, models, and surroundings are uncertain.
 
-You can find my papers on [Google Scholar](https://scholar.google.com/citations?user=-99KSTsAAAAJ&hl=en), browse my [academic CV](/cv/), or reach me at [siahkali@purdue.edu](mailto:siahkali@purdue.edu).
+My research connects **machine learning, uncertainty quantification, and control**. I am interested in how a system can combine uncertain observations, decide when to commit to a plan, and learn while respecting safety constraints. Before Purdue, I earned my B.S. in Electrical Engineering (Control) from the University of Tehran.
 
-[Download my CV (PDF)](/files/Farbod_Siahkali_CV.pdf)
+<p class="links links--lead"><a class="chip chip--main" href="/files/Farbod_Siahkali_CV.pdf">Download CV</a><a class="chip" href="{{ site.author.googlescholar }}">Google Scholar</a><a class="chip" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+
+## News
+
+{% include news-list.html home=true %}
+
+[All news](/Updates/)
 
 ## Research
 
-- **Reliable multi-sensor perception:** I develop conformal late-fusion methods for dependent sensor outputs. Experiments on synthetic data, CIFAR-10, CIFAR-100, and MELD reduced prediction-set size by 10–25% at fixed coverage.
-- **Planning under uncertainty:** I develop active-sensing and deferred-decision trajectory optimization for target identification and interception, including multi-agent systems with moving candidates.
-- **Learning under distribution shift:** I study pseudo-calibration and coverage guarantees when calibration and deployment distributions differ.
-- **Structured-response prediction:** I study conformal prediction on estimated response manifolds, accounting for both intrinsic and normal uncertainty.
-- **Safe reinforcement learning:** I develop policy-gradient methods with online parameter estimation and control barrier functions for evolving safety constraints.
+- **Reliable multi-sensor perception.** Conformal fusion for sensors whose errors depend on each other, giving smaller prediction sets at the same coverage.
+- **Planning under uncertainty.** Trajectories that gather information and keep options open until the true target is clear, for one or many agents.
+- **Learning under distribution shift.** Calibration and coverage guarantees when deployment data differ from calibration data.
+- **Structured-response prediction.** Conformal prediction for responses that lie near a low-dimensional manifold.
+- **Safe reinforcement learning.** Policy-gradient methods that estimate unknown parameters online and stay within control barrier function constraints.
 
-My work uses **Python, PyTorch, and MATLAB**, together with statistical learning, mixed-integer/conic optimization, and control-theoretic methods.
+## Selected Papers
 
-## Recent Updates
+{% include research-publications.html selected=true %}
 
-- **2026:** Our active-sensing and deferred-decision trajectory optimization paper is published in **IEEE Control Systems Letters**, and was presented at **IEEE CDC 2026**.
-- **2026:** Our paper on conformal prediction-based multi-sensor classification is published in **Neurocomputing**.
-- **2026:** Research mentoring in Purdue’s **ASPIRE REU** program.
+[All publications](/publications/)
 
-[More updates](/Updates/)
+## Education
 
-## Selected Publications & Preprints
+- **Ph.D. in Electrical Engineering**, Purdue University, expected May 2029
+- **M.S. in Electrical Engineering**, Purdue University, December 2026
+- **B.S. in Electrical Engineering (Control)**, University of Tehran, July 2023
 
-{% include research-publications.html brief=true selected=true %}
-
-[All publications, manuscripts, and research summaries](/publications/)
-
-## Background
-
-- **Ph.D. in Electrical Engineering**, Purdue University — expected May 2029.
-- **M.S. in Electrical Engineering**, Purdue University — December 2026.
-- **B.S. in Electrical Engineering (Control)**, University of Tehran — July 2023.
-
-My earlier research includes reinforcement learning for epidemic control and opinion shaping, as well as computer vision for detection, re-identification, attribute recognition, and multi-object tracking. I also review for Neurocomputing, IEEE Control Systems Letters, and IEEE CDC.
-
-[Full education, experience, teaching, and service](/cv/)
+I also review for Neurocomputing, IEEE Control Systems Letters, and IEEE CDC. My [CV](/cv/) covers research experience, teaching, and service.

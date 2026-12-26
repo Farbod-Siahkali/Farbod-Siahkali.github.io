@@ -1,0 +1,10 @@
+<ul class="news">
+{% for item in site.data.news %}
+{% assign show_item = true %}
+{% if include.home and item.home != true %}{% assign show_item = false %}{% endif %}
+{% if include.year and item.year != include.year %}{% assign show_item = false %}{% endif %}
+{% if show_item %}
+  <li><span class="news__date">{{ item.date }}</span><span class="news__text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
+{% endif %}
+{% endfor %}
+</ul>

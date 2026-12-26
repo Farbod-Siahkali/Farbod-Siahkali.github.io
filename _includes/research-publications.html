@@ -1,21 +1,19 @@
-<ul>
+<ul class="pubs{% if include.brief %} pubs--brief{% endif %}">
 {% for paper in site.data.research_publications %}
 {% assign show_paper = true %}
 {% if include.selected and paper.selected != true %}{% assign show_paper = false %}{% endif %}
 {% if include.category and paper.category != include.category %}{% assign show_paper = false %}{% endif %}
 {% if show_paper %}
-{% assign show_authors = false %}
-{% unless include.brief %}{% assign show_authors = true %}{% endunless %}
-{% if include.authors %}{% assign show_authors = true %}{% endif %}
-  <li>
-    <p>
-      {% if paper.url %}<strong><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></strong>{% else %}<strong>{{ paper.title | escape }}</strong>{% endif %}<br>
-      {% if show_authors and paper.authors %}{{ paper.authors | escape | replace: 'Farbod Siahkali', '<strong>Farbod Siahkali</strong>' }}.<br>{% endif %}
-      {% if paper.category == 'review' %}Under review at {{ paper.venue | escape }}.{% elsif paper.category == 'preparation' %}{% if paper.venue != '' %}In preparation for submission to {{ paper.venue | escape }}.{% else %}Manuscript in preparation.{% endif %}{% else %}{{ paper.venue | escape }}. {{ paper.status | escape }}{% endif %}
-      {% if paper.first_author %}{% unless show_authors and paper.authors %} First author.{% endunless %}{% endif %}
-      {% if paper.note %} {{ paper.note | escape }}{% endif %}
-      {% unless include.brief %}<br>{{ paper.detail | escape }}{% endunless %}
-    </p>
+{% assign paper_link = paper.url | default: paper.arxiv %}
+  <li class="pub">
+    {% if paper.image %}{% unless include.brief %}<div class="pub__thumb"><img src="/images/{{ paper.image }}" alt="{{ paper.image_alt | escape }}" loading="lazy"></div>{% endunless %}{% endif %}
+    <div class="pub__body">
+      <p class="pub__title">{% if paper_link %}<a href="{{ paper_link | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</p>
+      {% if paper.authors %}<p class="pub__authors">{{ paper.authors | escape | replace: 'Farbod Siahkali', '<strong>Farbod Siahkali</strong>' }}</p>{% endif %}
+      <p class="pub__venue">{% if paper.category == 'review' %}Under review at <em>{{ paper.venue | escape }}</em>{% elsif paper.category == 'preparation' %}Manuscript in preparation{% if paper.first_author %} · First author{% endif %}{% else %}<em>{{ paper.venue | escape }}</em>{% if paper.where %}, {{ paper.where | escape }}{% endif %}{% endif %}{% if paper.note %} · {{ paper.note | escape }}{% endif %}</p>
+      {% unless include.brief %}{% if paper.detail %}<p class="pub__detail">{{ paper.detail | escape }}</p>{% endif %}
+      {% if paper.url or paper.arxiv or paper.code %}<p class="links">{% if paper.url %}<a class="chip" href="{{ paper.url | escape }}">Paper</a>{% endif %}{% if paper.arxiv %}<a class="chip" href="{{ paper.arxiv | escape }}">arXiv</a>{% endif %}{% if paper.code %}<a class="chip" href="{{ paper.code | escape }}">Code</a>{% endif %}</p>{% endif %}{% endunless %}
+    </div>
   </li>
 {% endif %}
 {% endfor %}

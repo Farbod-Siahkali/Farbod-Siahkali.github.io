@@ -1,0 +1,208 @@
+/* ==========================================================================
+   SITE REFINEMENTS
+   Small additions on top of the AcademicPages theme.
+   ========================================================================== */
+
+:root {
+  --global-link-color: #1f7590;
+  --global-link-color-hover: #14505f;
+  --global-link-color-visited: #1f7590;
+  --global-text-color: #3b4145;
+  --global-text-color-light: #646c72;
+  --global-border-color: #e4e7e9;
+  --heading-color: #22282c;
+}
+
+html[data-theme="dark"] {
+  --global-bg-color: #1e2326;
+  --global-footer-bg-color: #191d20;
+  --global-border-color: #3a4247;
+  --global-dark-border-color: #3a4247;
+  --global-link-color: #79c4da;
+  --global-link-color-hover: #a9dcea;
+  --global-link-color-visited: #79c4da;
+  --global-masthead-link-color: #e6e9ea;
+  --global-masthead-link-color-hover: #ffffff;
+  --global-text-color: #d6dbde;
+  --global-text-color-light: #a3adb3;
+  --heading-color: #f2f4f5;
+}
+
+h1, h2, h3 { color: var(--heading-color); }
+
+/* Same comfortable line length on every page */
+.archive > *,
+.page__inner-wrap { max-width: 800px; }
+
+@media (min-width: 925px) {
+  .page { padding-right: 0; }
+}
+
+.page__content h1,
+.archive .page__title { margin-top: 0; font-size: 1.7em; line-height: 1.2; }
+
+.page__content h2,
+.archive h2 {
+  margin: 1.9em 0 0.8em;
+  padding-bottom: 0.4em;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.page__content li,
+.archive li { margin-bottom: 0.4em; }
+
+.page__content a,
+.archive a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+/* Header */
+.greedy-nav .visible-links a.is-current:before {
+  -webkit-transform: scaleX(1);
+          transform: scaleX(1);
+  height: 3px;
+  background: var(--global-link-color);
+}
+
+/* Sidebar */
+.author__avatar img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+.sidebar .author__name { color: var(--heading-color); }
+
+@media (min-width: 925px) {
+  .sidebar .author__name { margin-top: 0.6em; font-size: 1.15em; }
+  .sidebar p,
+  .sidebar li { font-size: 0.84em; }
+}
+
+/* Buttons and link rows */
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45em;
+  margin: 0.55em 0 0;
+}
+
+.links--lead { margin: 1.4em 0 0; gap: 0.6em; }
+.links__note { color: var(--global-text-color-light); font-size: 0.85em; }
+
+.page__content a.chip,
+.archive a.chip {
+  display: inline-block;
+  padding: 0.16em 0.7em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 4px;
+  color: var(--global-link-color);
+  font-size: 0.8em;
+  line-height: 1.6;
+  text-decoration: none;
+
+  &:hover { border-color: var(--global-link-color); }
+}
+
+.page__content .links--lead a.chip,
+.archive .links--lead a.chip { padding: 0.35em 0.95em; font-size: 0.88em; }
+
+.page__content .links--lead a.chip--main,
+.archive .links--lead a.chip--main {
+  border-color: var(--global-link-color);
+  background: var(--global-link-color);
+  color: var(--global-bg-color);
+
+  &:hover { background: var(--global-link-color-hover); border-color: var(--global-link-color-hover); }
+}
+
+/* Publications */
+.page__content .pubs,
+.archive .pubs { margin: 0; padding: 0; list-style: none; }
+
+.pubs .pub {
+  display: flex;
+  gap: 1.3em;
+  margin: 0 0 1.7em;
+}
+
+.pubs--brief .pub { margin-bottom: 1.1em; }
+
+.pub__thumb {
+  flex: 0 0 190px;
+
+  img {
+    display: block;
+    box-sizing: border-box;
+    width: 190px;
+    height: 130px;
+    padding: 5px;
+    border: 1px solid var(--global-border-color);
+    border-radius: 4px;
+    background: #fff;
+    object-fit: contain;
+  }
+}
+
+.pub__body { flex: 1; min-width: 0; }
+
+.pub .pub__title,
+.pub .pub__authors,
+.pub .pub__venue,
+.pub .pub__detail { margin: 0 0 0.2em; }
+
+.pub .pub__title {
+  color: var(--heading-color);
+  font-weight: bold;
+  line-height: 1.35;
+
+  a { text-decoration: none; }
+  a:hover { text-decoration: underline; }
+}
+
+.pub .pub__authors,
+.pub .pub__venue,
+.pub .pub__detail { font-size: 0.92em; }
+
+.pub .pub__venue { color: var(--global-text-color-light); }
+
+/* News */
+.page__content .news,
+.archive .news { margin: 0; padding: 0; list-style: none; }
+
+.news li { display: flex; gap: 1em; margin-bottom: 0.65em; }
+
+.news__date {
+  flex: 0 0 5em;
+  color: var(--global-text-color-light);
+  font-size: 0.92em;
+  line-height: 1.63;
+  white-space: nowrap;
+}
+
+.news__text { flex: 1; min-width: 0; }
+
+/* Phones */
+@media (max-width: 599px) {
+  .pubs .pub { flex-direction: column; gap: 0.7em; }
+  .pub__thumb { flex: none; }
+  .pub__thumb img { width: 100%; height: auto; max-height: 230px; }
+  .news__date { flex-basis: 4.6em; }
+}
+
+/* Animations off for people who ask for less motion */
+@media (prefers-reduced-motion: reduce) {
+  #main, .masthead, .page__footer { animation: none; }
+}
+
+.page__content .news + p { margin-top: 1em; }
+
+@media (max-width: 924px) {
+  .author__avatar { width: 64px; }
+  .author__urls:after { border-color: var(--global-bg-color) transparent; }
+}
+
+html[data-theme="dark"] .social-icons .fa-github { color: var(--global-text-color); }

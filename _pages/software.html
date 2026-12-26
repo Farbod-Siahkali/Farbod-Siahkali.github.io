@@ -1,0 +1,22 @@
+---
+layout: archive
+title: "Software & Datasets"
+permalink: /software/
+author_profile: true
+description: "Public research code and datasets by Farbod Siahkali."
+---
+
+<p>Public code and data from my research. Everything is on <a href="https://github.com/Farbod-Siahkali">GitHub</a>.</p>
+
+<ul class="pubs">
+{% for item in site.data.software %}
+  <li class="pub">
+    <div class="pub__body">
+      <p class="pub__title"><a href="{{ item.url }}">{{ item.name | escape }}</a></p>
+      <p class="pub__venue">{{ item.tags | escape }}</p>
+      <p class="pub__detail">{{ item.text | escape }}</p>
+      <p class="links"><a class="chip" href="{{ item.url }}">Code</a>{% if item.paper %}<a class="chip" href="{{ item.paper }}">Paper</a>{% endif %}</p>
+    </div>
+  </li>
+{% endfor %}
+</ul>

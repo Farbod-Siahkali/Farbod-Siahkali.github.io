@@ -1,0 +1,38 @@
+# Newest first. "home: true" also shows the item on the homepage.
+- date: "Dec 2026"
+  year: 2026
+  home: true
+  text: "Presented our paper on active sensing and deferred-decision trajectory optimization at **IEEE CDC 2026**. [Paper](https://doi.org/10.1109/LCSYS.2026.3703893)"
+- date: "Oct 2026"
+  year: 2026
+  home: true
+  text: "New preprint on multi-agent trajectory optimization with moving candidates, under review at **IEEE RA-L**. [arXiv](https://arxiv.org/abs/2610.17003)"
+- date: "2026"
+  year: 2026
+  home: true
+  text: "Our active-sensing paper was published in **IEEE Control Systems Letters**. [Paper](https://doi.org/10.1109/LCSYS.2026.3703893)"
+- date: "2026"
+  year: 2026
+  home: true
+  text: "Our paper on conformal prediction-based multi-sensor classification was published in **Neurocomputing**. [Paper](https://doi.org/10.1016/j.neucom.2026.133182)"
+- date: "2026"
+  year: 2026
+  text: "Mentored an undergraduate researcher through Purdue’s **ASPIRE REU** program."
+- date: "Feb 2026"
+  year: 2026
+  text: "New preprint on coverage guarantees for pseudo-calibrated conformal prediction under distribution shift, under review at **IEEE Signal Processing Letters**. [arXiv](https://arxiv.org/abs/2602.14913)"
+- date: "2025"
+  year: 2025
+  text: "Our paper on deep reinforcement learning for epidemic control was published at **IEEE CCTA 2025**. [Paper](https://ieeexplore.ieee.org/document/11151322)"
+- date: "Sep 2024"
+  year: 2024
+  text: "New preprint on opinion shaping with deep reinforcement learning. [arXiv](https://arxiv.org/abs/2409.11426)"
+- date: "Aug 2024"
+  year: 2024
+  text: "Started my Ph.D. in Electrical Engineering at **Purdue University** in Prof. Vijay Gupta’s lab."
+- date: "Jul 2023"
+  year: 2023
+  text: "Completed my B.S. at the **University of Tehran** and received the ECE faculty’s **Best Undergraduate Project Award**."
+- date: "2022"
+  year: 2022
+  text: "Published the **SIVD** vehicle dataset at **ICSPIS 2022**. [Paper](https://ieeexplore.ieee.org/document/10043932)"
