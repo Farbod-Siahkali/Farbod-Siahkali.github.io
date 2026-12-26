@@ -1,12 +1,15 @@
 # Header links, using the existing AcademicPages navigation.
 main:
-  - title: "About Me"
+  - title: "About"
     url: /
 
   - title: "Publications"
     url: /publications/
 
-  - title: "Updates"
+  - title: "Software"
+    url: /software/
+
+  - title: "News"
     url: /Updates/
 
   - title: "CV"
